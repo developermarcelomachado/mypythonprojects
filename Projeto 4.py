@@ -5,7 +5,7 @@ def calculadora():
     print("Bem-vindo à Calculadora Simples!")
 
     while True:
-        print("\nSelecione a operação:")
+        print("Selecione a operação:")
         print("1. Adição")
         print("2. Subtração")
         print("3. Multiplicação")
