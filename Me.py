@@ -21,7 +21,7 @@ while True:
 
 while True:
     try:
-        curso = input("Qual o curso você está realizando?")
+        curso = input("Qual o curso você está realizando??")
         if not curso.isalpha():
             print("O nome inserido deve ser válido")
         else:
